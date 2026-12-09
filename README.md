@@ -1,0 +1,3 @@
+# Sdrangel
+
+Windows reference.
